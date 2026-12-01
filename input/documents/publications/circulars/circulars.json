@@ -213883,5 +213883,27 @@
     "first_seen_utc": "2026-11-27 23:58:49 UTC+0000",
     "last_seen_utc": "2026-11-29 12:58:22 UTC+0000",
     "removed_utc": null
+  },
+  {
+    "nid": 43940,
+    "doc_id": "gad.2026-Nov-30.01",
+    "uuid": "bafd7f19-638a-4db3-9c67-696ef412c6d9",
+    "title_en": "Regarding the voluntary retirement of employees of Pune Municipal Corporation establishments approved by the end of November 2026.",
+    "title_mr": "पुणे महानगरपालिका आस्थापनेवरील सेवकांचे माहे नोव्हेंबर २०२६ अखेर मंजुरी मिळालेल्या ऐच्छिक सेवानिवृत्तीबाबत.",
+    "title_en_is_english": true,
+    "circular_date": "2026-11-30",
+    "tid": 18,
+    "department": "General Administration",
+    "created": "2026-11-30T12:11:29+00:00",
+    "changed": "2026-11-30T12:11:29+00:00",
+    "fid": 41305,
+    "file_url": "https://webadmin.pmc.gov.in/sites/default/files/circular/VRS%2030112026.pdf",
+    "filename": "VRS 30112026.pdf",
+    "filesize": 8550642,
+    "same_file_as": [],
+    "status": "ok",
+    "first_seen_utc": "2026-12-01 06:39:34 UTC+0000",
+    "last_seen_utc": "2026-12-01 06:39:34 UTC+0000",
+    "removed_utc": null
   }
 ]
