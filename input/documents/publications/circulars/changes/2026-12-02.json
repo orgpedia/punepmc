@@ -1,0 +1,20 @@
+[
+  {
+    "time_utc": "2026-12-02 13:45:45 UTC+0000",
+    "nid": 43951,
+    "doc_id": "gad.2026-Nov-30.02",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-02 13:45:45 UTC+0000",
+    "nid": 44008,
+    "doc_id": "gad.2026-Dec-02.01",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-02 13:45:45 UTC+0000",
+    "nid": 44028,
+    "doc_id": "mc-office.2026-Dec-02.01",
+    "event": "new"
+  }
+]

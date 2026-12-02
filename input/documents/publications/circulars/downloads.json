@@ -177094,5 +177094,62 @@
     "format": "pdf",
     "attempts": 1,
     "current": true
+  },
+  {
+    "fid": 41335,
+    "nids": [
+      43951
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/8935%2030112026.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Nov-30.02.pdf"
+    ],
+    "size": 406189,
+    "sha1": "e290eb5144612e49985bff87a5f5665bacd6115d",
+    "last_modified": "Tue, 01 Dec 2026 08:02:10 GMT",
+    "etag": "\"6b0e7f02-632ad\"",
+    "download_time_utc": "2026-12-02 13:46:00 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41382,
+    "nids": [
+      44008
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/helper2025.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-02.01.pdf"
+    ],
+    "size": 5473107,
+    "sha1": "b92f1c4420e84850a1a3a3d4c86419e2d268dbfc",
+    "last_modified": "Wed, 02 Dec 2026 07:07:11 GMT",
+    "etag": "\"6b0fc39f-538353\"",
+    "download_time_utc": "2026-12-02 13:46:06 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41424,
+    "nids": [
+      44028
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/Office%20Order%20-%20Developing%20amenity%20areas%20within%20Pune%20Municipal%20Corporation%20limits.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/mc-office.2026-Dec-02.01.pdf"
+    ],
+    "size": 271290,
+    "sha1": "dcc19a1bee1301c834462169de37d9d9ac598d47",
+    "last_modified": "Wed, 02 Dec 2026 12:19:44 GMT",
+    "etag": "\"6b100ce0-423ba\"",
+    "download_time_utc": "2026-12-02 13:46:08 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
   }
 ]

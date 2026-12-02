@@ -32709,6 +32709,18 @@
     "metadata_time_utc": "2026-11-29 14:04:18 UTC+0000"
   },
   {
+    "doc_id": "gad.2026-Dec-02.01",
+    "fid": 41382,
+    "identifier": "in.gov.pmc.circular.gad.2026-Dec-02.01",
+    "collection": "pune-pmc",
+    "sha1": "b92f1c4420e84850a1a3a3d4c86419e2d268dbfc",
+    "time_utc": "2026-12-02 13:46:47 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.gad.2026-Dec-02.01",
+    "metadata_sha1": "b78400b27bbd266f40d00fb03de2ae5ad3eee24a",
+    "message": ""
+  },
+  {
     "doc_id": "gad.2026-Nov-02.01",
     "fid": 40272,
     "identifier": "in.gov.pmc.circular.gad.2026-Nov-02.01",
@@ -33150,6 +33162,18 @@
     "upload_success": true,
     "archive_url": "https://archive.org/details/in.gov.pmc.circular.gad.2026-Nov-30.01",
     "metadata_sha1": "1932d6ff5cf626c133acd04625d7f068398857e4",
+    "message": ""
+  },
+  {
+    "doc_id": "gad.2026-Nov-30.02",
+    "fid": 41335,
+    "identifier": "in.gov.pmc.circular.gad.2026-Nov-30.02",
+    "collection": "pune-pmc",
+    "sha1": "e290eb5144612e49985bff87a5f5665bacd6115d",
+    "time_utc": "2026-12-02 13:46:09 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.gad.2026-Nov-30.02",
+    "metadata_sha1": "b3fe8dae29d1ed43478e25bcb68c0de1c7bcbd0c",
     "message": ""
   },
   {
@@ -37818,6 +37842,18 @@
     "metadata_sha1": "46e595630162cdfc700f0fcf504d1f43d53871a7",
     "message": "",
     "metadata_time_utc": "2026-11-22 12:41:44 UTC+0000"
+  },
+  {
+    "doc_id": "mc-office.2026-Dec-02.01",
+    "fid": 41424,
+    "identifier": "in.gov.pmc.circular.mc-office.2026-Dec-02.01",
+    "collection": "pune-pmc",
+    "sha1": "dcc19a1bee1301c834462169de37d9d9ac598d47",
+    "time_utc": "2026-12-02 13:47:08 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.mc-office.2026-Dec-02.01",
+    "metadata_sha1": "6687d58f9485960c03950baab691cf684180d114",
+    "message": ""
   },
   {
     "doc_id": "mc-office.2026-Nov-27.01",
