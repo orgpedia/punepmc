@@ -177151,5 +177151,157 @@
     "format": "pdf",
     "attempts": 1,
     "current": true
+  },
+  {
+    "fid": 41427,
+    "nids": [
+      44034
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/9107%2002122026.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-02.02.pdf"
+    ],
+    "size": 1145182,
+    "sha1": "f1e293aeb42b5a5f9d70cf63a269d1a45b07a523",
+    "last_modified": "Wed, 02 Dec 2026 13:51:03 GMT",
+    "etag": "\"6b102247-11795e\"",
+    "download_time_utc": "2026-12-03 17:59:54 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41446,
+    "nids": [
+      44041
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/Pune%20pustak%20mohostav.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-03.01.pdf"
+    ],
+    "size": 263842,
+    "sha1": "aa08fcb0680528185a2171c3a7edf1f67bddd519",
+    "last_modified": "Thu, 03 Dec 2026 06:08:53 GMT",
+    "etag": "\"6b110775-406a2\"",
+    "download_time_utc": "2026-12-03 17:59:56 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41447,
+    "nids": [
+      44043
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/GANESH%20SAHAKARI%20BANK%20.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/labour.2026-Dec-03.01.pdf"
+    ],
+    "size": 1603515,
+    "sha1": "3b658ccc8aa9d1252b872cc37b7d6c86a1bfbbda",
+    "last_modified": "Thu, 03 Dec 2026 06:29:03 GMT",
+    "etag": "\"6b110c2f-1877bb\"",
+    "download_time_utc": "2026-12-03 17:59:59 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41495,
+    "nids": [
+      44080
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/niyukti%20aadesh%20Marathi%20madhyam._1.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/primary-edu.2026-Dec-03.01.pdf"
+    ],
+    "size": 7001462,
+    "sha1": "d343172a4d65096eb29109573523328996362221",
+    "last_modified": "Thu, 03 Dec 2026 11:35:02 GMT",
+    "etag": "\"6b1153e6-6ad576\"",
+    "download_time_utc": "2026-12-03 18:00:05 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41496,
+    "nids": [
+      44082
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/niyukti%20aadesh%20Urdu%20madhyam.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/primary-edu.2026-Dec-03.02.pdf"
+    ],
+    "size": 5551702,
+    "sha1": "fb656d0d575836fc1e61704b53e17c6a32d9641c",
+    "last_modified": "Thu, 03 Dec 2026 11:43:05 GMT",
+    "etag": "\"6b1155c9-54b656\"",
+    "download_time_utc": "2026-12-03 18:00:11 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41497,
+    "nids": [
+      44084
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/Niyukti%20aadesh%20English%20Madhyam.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/primary-edu.2026-Dec-03.03.pdf"
+    ],
+    "size": 9258397,
+    "sha1": "367379f046f0b5ac0e6a6e63cf481fc6224588d1",
+    "last_modified": "Thu, 03 Dec 2026 11:47:20 GMT",
+    "etag": "\"6b1156c8-8d459d\"",
+    "download_time_utc": "2026-12-03 18:00:20 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41501,
+    "nids": [
+      44089
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/Mayor%20Public%20Relations%20and%20Health%20Checkup%20Camp.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-03.03.pdf"
+    ],
+    "size": 319864,
+    "sha1": "1cd9af65a815827c72482bc1e306ac21bc87bbb8",
+    "last_modified": "Thu, 03 Dec 2026 12:39:00 GMT",
+    "etag": "\"6b1162e4-4e178\"",
+    "download_time_utc": "2026-12-03 18:00:22 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41503,
+    "nids": [
+      44087
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/9147%2003122026_0.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-03.02.pdf"
+    ],
+    "size": 911276,
+    "sha1": "4b9c4f3ff8ca404701aa3197aba48ec15ce1ff58",
+    "last_modified": "Thu, 03 Dec 2026 12:54:22 GMT",
+    "etag": "\"6b11667e-de7ac\"",
+    "download_time_utc": "2026-12-03 18:00:24 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
   }
 ]
