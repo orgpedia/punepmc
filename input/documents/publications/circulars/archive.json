@@ -2515,6 +2515,18 @@
     "metadata_time_utc": "2026-11-29 14:04:24 UTC+0000"
   },
   {
+    "doc_id": "accounts.2026-Dec-04.01",
+    "fid": 41548,
+    "identifier": "in.gov.pmc.circular.accounts.2026-Dec-04.01",
+    "collection": "pune-pmc",
+    "sha1": "2fdef77fd618384ea5aa8fae9cf93511d19b7a69",
+    "time_utc": "2026-12-04 23:10:49 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.accounts.2026-Dec-04.01",
+    "metadata_sha1": "15989082c220f16eb66a6829c7b241ba1ee2832f",
+    "message": ""
+  },
+  {
     "doc_id": "accounts.2026-Nov-13.01",
     "fid": 40676,
     "identifier": "in.gov.pmc.circular.accounts.2026-Nov-13.01",
@@ -32721,6 +32733,54 @@
     "message": ""
   },
   {
+    "doc_id": "gad.2026-Dec-02.02",
+    "fid": 41427,
+    "identifier": "in.gov.pmc.circular.gad.2026-Dec-02.02",
+    "collection": "pune-pmc",
+    "sha1": "f1e293aeb42b5a5f9d70cf63a269d1a45b07a523",
+    "time_utc": "2026-12-04 23:06:34 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.gad.2026-Dec-02.02",
+    "metadata_sha1": "c0fb01e002b11ded6c78f0a102aeafd76559aed7",
+    "message": ""
+  },
+  {
+    "doc_id": "gad.2026-Dec-03.01",
+    "fid": 41446,
+    "identifier": "in.gov.pmc.circular.gad.2026-Dec-03.01",
+    "collection": "pune-pmc",
+    "sha1": "aa08fcb0680528185a2171c3a7edf1f67bddd519",
+    "time_utc": "2026-12-04 23:07:05 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.gad.2026-Dec-03.01",
+    "metadata_sha1": "a09b71945c2777250b7de4b0557fcb9ed6c04728",
+    "message": ""
+  },
+  {
+    "doc_id": "gad.2026-Dec-03.02",
+    "fid": 41503,
+    "identifier": "in.gov.pmc.circular.gad.2026-Dec-03.02",
+    "collection": "pune-pmc",
+    "sha1": "4b9c4f3ff8ca404701aa3197aba48ec15ce1ff58",
+    "time_utc": "2026-12-04 23:09:09 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.gad.2026-Dec-03.02",
+    "metadata_sha1": "fb6e92fdd83acf4333fa7b463129f9ddea88e801",
+    "message": ""
+  },
+  {
+    "doc_id": "gad.2026-Dec-03.03",
+    "fid": 41501,
+    "identifier": "in.gov.pmc.circular.gad.2026-Dec-03.03",
+    "collection": "pune-pmc",
+    "sha1": "1cd9af65a815827c72482bc1e306ac21bc87bbb8",
+    "time_utc": "2026-12-04 23:09:38 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.gad.2026-Dec-03.03",
+    "metadata_sha1": "5ee2bbcb9d2f0fc1b08e36d61bb4e3547f2fc106",
+    "message": ""
+  },
+  {
     "doc_id": "gad.2026-Nov-02.01",
     "fid": 40272,
     "identifier": "in.gov.pmc.circular.gad.2026-Nov-02.01",
@@ -33174,6 +33234,18 @@
     "upload_success": true,
     "archive_url": "https://archive.org/details/in.gov.pmc.circular.gad.2026-Nov-30.02",
     "metadata_sha1": "b3fe8dae29d1ed43478e25bcb68c0de1c7bcbd0c",
+    "message": ""
+  },
+  {
+    "doc_id": "gad.2026-Nov-30.03",
+    "fid": 41530,
+    "identifier": "in.gov.pmc.circular.gad.2026-Nov-30.03",
+    "collection": "pune-pmc",
+    "sha1": "5a91be160f65700cfe702181fadba840d0fe7b8d",
+    "time_utc": "2026-12-04 23:10:21 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.gad.2026-Nov-30.03",
+    "metadata_sha1": "2a95c013bc7da3e51e5aef4ee66aeb7916cffd5c",
     "message": ""
   },
   {
@@ -37457,6 +37529,30 @@
     "metadata_time_utc": "2026-11-29 13:43:15 UTC+0000"
   },
   {
+    "doc_id": "labour.2026-Dec-03.01",
+    "fid": 41447,
+    "identifier": "in.gov.pmc.circular.labour.2026-Dec-03.01",
+    "collection": "pune-pmc",
+    "sha1": "3b658ccc8aa9d1252b872cc37b7d6c86a1bfbbda",
+    "time_utc": "2026-12-04 23:07:27 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.labour.2026-Dec-03.01",
+    "metadata_sha1": "154b371b2566bae6b02fd0cc26afc5667a55e6d0",
+    "message": ""
+  },
+  {
+    "doc_id": "labour.2026-Dec-04.01",
+    "fid": 41514,
+    "identifier": "in.gov.pmc.circular.labour.2026-Dec-04.01",
+    "collection": "pune-pmc",
+    "sha1": "94612ca55dfdf04535d786643b76ca785689615c",
+    "time_utc": "2026-12-04 23:10:00 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.labour.2026-Dec-04.01",
+    "metadata_sha1": "c7d2e0d5b0eb9ff9fd9e4174f2bec9b7001096d1",
+    "message": ""
+  },
+  {
     "doc_id": "labour.2026-Nov-02.01",
     "fid": 40269,
     "identifier": "in.gov.pmc.circular.labour.2026-Nov-02.01",
@@ -38606,6 +38702,42 @@
     "metadata_sha1": "43564eab4a40630c8c7c8c5c04ad105f9d5b9a70",
     "message": "",
     "metadata_time_utc": "2026-11-29 13:56:08 UTC+0000"
+  },
+  {
+    "doc_id": "primary-edu.2026-Dec-03.01",
+    "fid": 41495,
+    "identifier": "in.gov.pmc.circular.primary-edu.2026-Dec-03.01",
+    "collection": "pune-pmc",
+    "sha1": "d343172a4d65096eb29109573523328996362221",
+    "time_utc": "2026-12-04 23:07:53 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.primary-edu.2026-Dec-03.01",
+    "metadata_sha1": "5122c52a7331707f86b5b834630f9aec6d893653",
+    "message": ""
+  },
+  {
+    "doc_id": "primary-edu.2026-Dec-03.02",
+    "fid": 41496,
+    "identifier": "in.gov.pmc.circular.primary-edu.2026-Dec-03.02",
+    "collection": "pune-pmc",
+    "sha1": "fb656d0d575836fc1e61704b53e17c6a32d9641c",
+    "time_utc": "2026-12-04 23:08:19 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.primary-edu.2026-Dec-03.02",
+    "metadata_sha1": "33def4283228d8c1c05fc3541f149ed7968dcf6e",
+    "message": ""
+  },
+  {
+    "doc_id": "primary-edu.2026-Dec-03.03",
+    "fid": 41497,
+    "identifier": "in.gov.pmc.circular.primary-edu.2026-Dec-03.03",
+    "collection": "pune-pmc",
+    "sha1": "367379f046f0b5ac0e6a6e63cf481fc6224588d1",
+    "time_utc": "2026-12-04 23:08:46 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.primary-edu.2026-Dec-03.03",
+    "metadata_sha1": "0962d012958faafcd727a3029264acb11ac7a89a",
+    "message": ""
   },
   {
     "doc_id": "ptax.2024-Jun-12.01",

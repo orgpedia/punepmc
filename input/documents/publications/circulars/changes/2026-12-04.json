@@ -1,0 +1,20 @@
+[
+  {
+    "time_utc": "2026-12-04 23:06:10 UTC+0000",
+    "nid": 44095,
+    "doc_id": "labour.2026-Dec-04.01",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-04 23:06:10 UTC+0000",
+    "nid": 44106,
+    "doc_id": "gad.2026-Nov-30.03",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-04 23:06:10 UTC+0000",
+    "nid": 44110,
+    "doc_id": "accounts.2026-Dec-04.01",
+    "event": "new"
+  }
+]

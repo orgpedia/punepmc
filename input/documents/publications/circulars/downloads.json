@@ -177303,5 +177303,62 @@
     "format": "pdf",
     "attempts": 1,
     "current": true
+  },
+  {
+    "fid": 41514,
+    "nids": [
+      44095
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/pension%20mtg.%20Decembar%202026.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/labour.2026-Dec-04.01.pdf"
+    ],
+    "size": 730464,
+    "sha1": "94612ca55dfdf04535d786643b76ca785689615c",
+    "last_modified": "Fri, 04 Dec 2026 06:43:58 GMT",
+    "etag": "\"6b12612e-b2560\"",
+    "download_time_utc": "2026-12-04 23:06:29 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41530,
+    "nids": [
+      44106
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/8942%2030112026_removed.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Nov-30.03.pdf"
+    ],
+    "size": 426069,
+    "sha1": "5a91be160f65700cfe702181fadba840d0fe7b8d",
+    "last_modified": "Fri, 04 Dec 2026 12:07:55 GMT",
+    "etag": "\"6b12ad1b-68055\"",
+    "download_time_utc": "2026-12-04 23:06:30 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41548,
+    "nids": [
+      44110
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/Prabhag%20samiti%20Power%20Deligation.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/accounts.2026-Dec-04.01.pdf"
+    ],
+    "size": 497378,
+    "sha1": "2fdef77fd618384ea5aa8fae9cf93511d19b7a69",
+    "last_modified": "Fri, 04 Dec 2026 13:40:51 GMT",
+    "etag": "\"6b12c2e3-796e2\"",
+    "download_time_utc": "2026-12-04 23:06:32 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
   }
 ]
