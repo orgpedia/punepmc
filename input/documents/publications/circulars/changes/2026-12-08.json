@@ -1,0 +1,20 @@
+[
+  {
+    "time_utc": "2026-12-08 04:54:54 UTC+0000",
+    "nid": 44118,
+    "doc_id": "accounts.2026-Dec-07.01",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-08 04:54:54 UTC+0000",
+    "nid": 44122,
+    "doc_id": "accounts.2026-Dec-07.02",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-08 04:54:54 UTC+0000",
+    "nid": 44126,
+    "doc_id": "gad.2026-Dec-07.01",
+    "event": "new"
+  }
+]
