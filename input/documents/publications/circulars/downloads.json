@@ -177417,5 +177417,62 @@
     "format": "pdf",
     "attempts": 1,
     "current": true
+  },
+  {
+    "fid": 41588,
+    "nids": [
+      44137
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/Circular%20Letter.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/audit.2026-Dec-08.01.pdf"
+    ],
+    "size": 1300544,
+    "sha1": "3c93b91f5581f56f66c2ece00f1bf87cbd4cbbe2",
+    "last_modified": "Tue, 08 Dec 2026 06:46:38 GMT",
+    "etag": "\"6b17a7ce-13d840\"",
+    "download_time_utc": "2026-12-09 01:46:48 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41602,
+    "nids": [
+      44146
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/9380%2008122026.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-08.01.pdf"
+    ],
+    "size": 255888,
+    "sha1": "9eca407e2ab0d50ac066a2037e31bed33beda194",
+    "last_modified": "Tue, 08 Dec 2026 09:49:27 GMT",
+    "etag": "\"6b17d2a7-3e790\"",
+    "download_time_utc": "2026-12-09 01:46:49 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41605,
+    "nids": [
+      44150
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/9375%2008122026.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-08.02.pdf"
+    ],
+    "size": 319592,
+    "sha1": "617293aa95ecbce22ccee973f85ad5fe7227045f",
+    "last_modified": "Tue, 08 Dec 2026 10:55:32 GMT",
+    "etag": "\"6b17e224-4e068\"",
+    "download_time_utc": "2026-12-09 01:46:51 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
   }
 ]
