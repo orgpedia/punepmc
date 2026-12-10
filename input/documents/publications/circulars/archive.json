@@ -43932,6 +43932,18 @@
     "metadata_time_utc": "2026-11-22 12:32:21 UTC+0000"
   },
   {
+    "doc_id": "tender-cell.2026-Dec-09.01",
+    "fid": 41626,
+    "identifier": "in.gov.pmc.circular.tender-cell.2026-Dec-09.01",
+    "collection": "pune-pmc",
+    "sha1": "52ccc675c3f5365777504dc31f66a90a3d1d4c2a",
+    "time_utc": "2026-12-10 06:12:07 UTC+0000",
+    "upload_success": true,
+    "archive_url": "https://archive.org/details/in.gov.pmc.circular.tender-cell.2026-Dec-09.01",
+    "metadata_sha1": "005b212c4cf580b4613459f4cf42cd214208dbe6",
+    "message": ""
+  },
+  {
     "doc_id": "tender.2020-Jul-24.01",
     "fid": 9262,
     "identifier": "in.gov.pmc.circular.tender.2020-Jul-24.01",

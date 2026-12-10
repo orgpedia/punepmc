@@ -214345,5 +214345,27 @@
     "first_seen_utc": "2026-12-09 01:45:44 UTC+0000",
     "last_seen_utc": "2026-12-09 01:45:44 UTC+0000",
     "removed_utc": null
+  },
+  {
+    "nid": 44174,
+    "doc_id": "tender-cell.2026-Dec-09.01",
+    "uuid": "58cc0957-f832-4c18-8ebe-abe3e57316f4",
+    "title_en": "Regarding technical difficulties on the Pune Municipal Corporation website (https://mahatenders.gov.in)",
+    "title_mr": "पुणे महानगरपालिका https://mahatenders.gov.in या संकेतस्थळावरील तांत्रिक अडचणीबाबत",
+    "title_en_is_english": true,
+    "circular_date": "2026-12-09",
+    "tid": 343,
+    "department": "Tender Cell",
+    "created": "2026-12-09T10:42:57+00:00",
+    "changed": "2026-12-09T10:42:57+00:00",
+    "fid": 41626,
+    "file_url": "https://webadmin.pmc.gov.in/sites/default/files/circular/Tender%20Circular.pdf",
+    "filename": "Tender Circular.pdf",
+    "filesize": 494836,
+    "same_file_as": [],
+    "status": "ok",
+    "first_seen_utc": "2026-12-10 06:11:29 UTC+0000",
+    "last_seen_utc": "2026-12-10 06:11:29 UTC+0000",
+    "removed_utc": null
   }
 ]

@@ -177474,5 +177474,24 @@
     "format": "pdf",
     "attempts": 1,
     "current": true
+  },
+  {
+    "fid": 41626,
+    "nids": [
+      44174
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/Tender%20Circular.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/tender-cell.2026-Dec-09.01.pdf"
+    ],
+    "size": 494836,
+    "sha1": "52ccc675c3f5365777504dc31f66a90a3d1d4c2a",
+    "last_modified": "Wed, 09 Dec 2026 10:42:37 GMT",
+    "etag": "\"6b19309d-78cf4\"",
+    "download_time_utc": "2026-12-10 06:12:06 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
   }
 ]
