@@ -177493,5 +177493,43 @@
     "format": "pdf",
     "attempts": 1,
     "current": true
+  },
+  {
+    "fid": 41643,
+    "nids": [
+      44185
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/Budget%20time.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/accounts.2026-Dec-10.01.pdf"
+    ],
+    "size": 386538,
+    "sha1": "d734b19c7ed657604612189607008a32228c6aed",
+    "last_modified": "Thu, 10 Dec 2026 06:15:05 GMT",
+    "etag": "\"6b1a4369-5e5ea\"",
+    "download_time_utc": "2026-12-11 07:59:57 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41655,
+    "nids": [
+      44193
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/marathon%20circular_4_03-Copy.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-10.01.pdf"
+    ],
+    "size": 289524,
+    "sha1": "b934f94df2c58c9d5017b3c1e12a38094de5e6eb",
+    "last_modified": "Thu, 10 Dec 2026 07:53:48 GMT",
+    "etag": "\"6b1a5a8c-46af4\"",
+    "download_time_utc": "2026-12-11 08:00:02 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
   }
 ]
