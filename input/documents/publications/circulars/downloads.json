@@ -177531,5 +177531,119 @@
     "format": "pdf",
     "attempts": 1,
     "current": true
+  },
+  {
+    "fid": 41759,
+    "nids": [
+      44232
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/9594%2011.12.26.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-14.01.pdf"
+    ],
+    "size": 302718,
+    "sha1": "f16996ca931357f7cb3d7eed37127546635e9524",
+    "last_modified": "Mon, 14 Dec 2026 06:49:43 GMT",
+    "etag": "\"6b1f9187-49e7e\"",
+    "download_time_utc": "2026-12-15 12:33:42 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41760,
+    "nids": [
+      44234
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/9596%2011.12.26.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-14.02.pdf"
+    ],
+    "size": 469242,
+    "sha1": "835991fc3765d00fa5d64692edc31fb136717513",
+    "last_modified": "Mon, 14 Dec 2026 06:52:53 GMT",
+    "etag": "\"6b1f9245-728fa\"",
+    "download_time_utc": "2026-12-15 12:33:44 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41771,
+    "nids": [
+      44244
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/The%20Sexual%20Harassment%20of%20Women%20at%20Workplace.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/training.2026-Dec-14.01.pdf"
+    ],
+    "size": 675676,
+    "sha1": "b6a0d3ab7d2e86f7ad0f36eacbabb0ccca9d5887",
+    "last_modified": "Mon, 14 Dec 2026 09:59:35 GMT",
+    "etag": "\"6b1fbe07-a4f5c\"",
+    "download_time_utc": "2026-12-15 12:33:46 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41779,
+    "nids": [
+      44247
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/9659%2014.12.26.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-14.03.pdf"
+    ],
+    "size": 233397,
+    "sha1": "2130026692d8666084b6af11f65cf3ac053d2ee6",
+    "last_modified": "Mon, 14 Dec 2026 10:38:24 GMT",
+    "etag": "\"6b1fc720-38fb5\"",
+    "download_time_utc": "2026-12-15 12:33:47 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41847,
+    "nids": [
+      44265
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/new%20jr%20eng.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/training.2026-Dec-15.01.pdf"
+    ],
+    "size": 5326917,
+    "sha1": "0e26e1eec2da225785009f17ab442c9a36724298",
+    "last_modified": "Tue, 15 Dec 2026 08:19:58 GMT",
+    "etag": "\"6b20f82e-514845\"",
+    "download_time_utc": "2026-12-15 12:33:54 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 41848,
+    "nids": [
+      44267
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/DE%20training.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/training.2026-Dec-15.02.pdf"
+    ],
+    "size": 9882123,
+    "sha1": "302bc006ce1397d1044719df06e949c7ceda7947",
+    "last_modified": "Tue, 15 Dec 2026 08:23:20 GMT",
+    "etag": "\"6b20f8f8-96ca0b\"",
+    "download_time_utc": "2026-12-15 12:34:03 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
   }
 ]

@@ -1,0 +1,38 @@
+[
+  {
+    "time_utc": "2026-12-15 12:33:36 UTC+0000",
+    "nid": 44232,
+    "doc_id": "gad.2026-Dec-14.01",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-15 12:33:36 UTC+0000",
+    "nid": 44234,
+    "doc_id": "gad.2026-Dec-14.02",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-15 12:33:36 UTC+0000",
+    "nid": 44244,
+    "doc_id": "training.2026-Dec-14.01",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-15 12:33:36 UTC+0000",
+    "nid": 44247,
+    "doc_id": "gad.2026-Dec-14.03",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-15 12:33:36 UTC+0000",
+    "nid": 44265,
+    "doc_id": "training.2026-Dec-15.01",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-15 12:33:36 UTC+0000",
+    "nid": 44267,
+    "doc_id": "training.2026-Dec-15.02",
+    "event": "new"
+  }
+]
