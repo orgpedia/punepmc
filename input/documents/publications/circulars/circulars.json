@@ -214543,5 +214543,27 @@
     "first_seen_utc": "2026-12-15 12:33:20 UTC+0000",
     "last_seen_utc": "2026-12-15 12:33:20 UTC+0000",
     "removed_utc": null
+  },
+  {
+    "nid": 44328,
+    "doc_id": "gad.2026-Dec-16.01",
+    "uuid": "415736da-0e2b-435a-bf17-41265ed74825",
+    "title_en": "Regarding the filling of the post of Deputy Health Officer (Class-1) under the Health Department of the Pune Municipal Corporation through temporary promotion.",
+    "title_mr": "पुणे महानगरपालिका आरोग्य विभागाकडील उप आरोग्य अधिकारी, वर्ग-१ पद तात्पुरत्या पदोन्नतीने भरणेबाबत.",
+    "title_en_is_english": true,
+    "circular_date": "2026-12-16",
+    "tid": 18,
+    "department": "General Administration",
+    "created": "2026-12-16T10:03:29+00:00",
+    "changed": "2026-12-16T10:03:29+00:00",
+    "fid": 41968,
+    "file_url": "https://webadmin.pmc.gov.in/sites/default/files/circular/dy%20health%20offider%20order.pdf",
+    "filename": "dy health offider order.pdf",
+    "filesize": 3848026,
+    "same_file_as": [],
+    "status": "ok",
+    "first_seen_utc": "2026-12-16 22:59:07 UTC+0000",
+    "last_seen_utc": "2026-12-16 22:59:07 UTC+0000",
+    "removed_utc": null
   }
 ]

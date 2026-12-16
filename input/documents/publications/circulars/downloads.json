@@ -177645,5 +177645,24 @@
     "format": "pdf",
     "attempts": 1,
     "current": true
+  },
+  {
+    "fid": 41968,
+    "nids": [
+      44328
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/dy%20health%20offider%20order.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-16.01.pdf"
+    ],
+    "size": 3848026,
+    "sha1": "8b62ebeb4ae793142ce3fb65cf667697b337cf9b",
+    "last_modified": "Wed, 16 Dec 2026 10:03:20 GMT",
+    "etag": "\"6b2261e8-3ab75a\"",
+    "download_time_utc": "2026-12-16 22:59:34 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
   }
 ]
