@@ -177664,5 +177664,24 @@
     "format": "pdf",
     "attempts": 1,
     "current": true
+  },
+  {
+    "fid": 42104,
+    "nids": [
+      44371
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/Bakshis%20Na%20%20swikarane%20Babat.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/vigilance.2026-Dec-18.01.pdf"
+    ],
+    "size": 1399177,
+    "sha1": "f9eae3a2d78a0925343e8dfd2bc0571f438771af",
+    "last_modified": "Fri, 18 Dec 2026 12:08:15 GMT",
+    "etag": "\"6b25222f-155989\"",
+    "download_time_utc": "2026-12-18 20:26:55 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
   }
 ]

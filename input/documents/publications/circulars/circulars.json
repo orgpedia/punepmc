@@ -214565,5 +214565,27 @@
     "first_seen_utc": "2026-12-16 22:59:07 UTC+0000",
     "last_seen_utc": "2026-12-16 22:59:07 UTC+0000",
     "removed_utc": null
+  },
+  {
+    "nid": 44371,
+    "doc_id": "vigilance.2026-Dec-18.01",
+    "uuid": "59010bdb-9977-4e3e-b0e9-a396fa4d734a",
+    "title_en": "Regarding the commitment to provide services to citizens, and the policy of not accepting any money or rewards beyond the prescribed fees.",
+    "title_mr": "नागरिकांना सेवा देण्याबाबतची बांधिलकी तसेच विहित शुल्का  व्यतिरिक्त इतर रक्कम किंवा बक्षीस  न स्वीकारण्याबाबत.",
+    "title_en_is_english": true,
+    "circular_date": "2026-12-18",
+    "tid": 251,
+    "department": "Vigilance Department",
+    "created": "2026-12-18T12:08:26+00:00",
+    "changed": "2026-12-18T12:08:26+00:00",
+    "fid": 42104,
+    "file_url": "https://webadmin.pmc.gov.in/sites/default/files/circular/Bakshis%20Na%20%20swikarane%20Babat.pdf",
+    "filename": "Bakshis Na  swikarane Babat.pdf",
+    "filesize": 1399177,
+    "same_file_as": [],
+    "status": "ok",
+    "first_seen_utc": "2026-12-18 20:26:30 UTC+0000",
+    "last_seen_utc": "2026-12-18 20:26:30 UTC+0000",
+    "removed_utc": null
   }
 ]
