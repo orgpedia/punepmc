@@ -177683,5 +177683,24 @@
     "format": "pdf",
     "attempts": 1,
     "current": true
+  },
+  {
+    "fid": 42192,
+    "nids": [
+      44394
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10079%2018122026.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-21.01.pdf"
+    ],
+    "size": 513207,
+    "sha1": "7aaf04de40ce549a7e77607c391b2122f680fbdb",
+    "last_modified": "Mon, 21 Dec 2026 10:40:18 GMT",
+    "etag": "\"6b290212-7d4b7\"",
+    "download_time_utc": "2026-12-21 22:55:30 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
   }
 ]

@@ -214587,5 +214587,27 @@
     "first_seen_utc": "2026-12-18 20:26:30 UTC+0000",
     "last_seen_utc": "2026-12-20 09:56:24 UTC+0000",
     "removed_utc": null
+  },
+  {
+    "nid": 44394,
+    "doc_id": "gad.2026-Dec-21.01",
+    "uuid": "738a2cc5-39ad-4989-a861-8946ac6ec500",
+    "title_en": "Regarding the temporary promotion of an official from the post of \"Assistant Law Officer\" (Class-II) to the post of \"Law Officer\" (Class-I) under the Pune Municipal Corporation administration.",
+    "title_mr": "पुणे महानगरपालिका प्रशासनाकडील \"सहाय्यक विधी अधिकारी\" वर्ग-२ या पदावरून \"विधी अधिकारी\" वर्ग-१ या पदावर तात्पुरती पदोन्नती देणेबाबत.",
+    "title_en_is_english": true,
+    "circular_date": "2026-12-21",
+    "tid": 18,
+    "department": "General Administration",
+    "created": "2026-12-21T10:40:48+00:00",
+    "changed": "2026-12-21T10:40:48+00:00",
+    "fid": 42192,
+    "file_url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10079%2018122026.pdf",
+    "filename": "10079 18122026.pdf",
+    "filesize": 513207,
+    "same_file_as": [],
+    "status": "ok",
+    "first_seen_utc": "2026-12-21 22:54:54 UTC+0000",
+    "last_seen_utc": "2026-12-21 22:54:54 UTC+0000",
+    "removed_utc": null
   }
 ]
