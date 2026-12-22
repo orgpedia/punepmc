@@ -1,0 +1,98 @@
+[
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44400,
+    "doc_id": "gad.2026-Dec-17.01",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44402,
+    "doc_id": "gad.2026-Dec-17.02",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44404,
+    "doc_id": "gad.2026-Dec-17.03",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44406,
+    "doc_id": "gad.2026-Dec-17.04",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44408,
+    "doc_id": "gad.2026-Dec-18.01",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44410,
+    "doc_id": "gad.2026-Dec-18.02",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44412,
+    "doc_id": "gad.2026-Dec-18.03",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44414,
+    "doc_id": "gad.2026-Dec-18.04",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44416,
+    "doc_id": "gad.2026-Dec-18.05",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44418,
+    "doc_id": "gad.2026-Dec-18.06",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44420,
+    "doc_id": "gad.2026-Dec-18.07",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44422,
+    "doc_id": "gad.2026-Dec-18.08",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44424,
+    "doc_id": "gad.2026-Dec-18.09",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44463,
+    "doc_id": "vigilance.2026-Dec-22.01",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44466,
+    "doc_id": "census.2026-Dec-22.01",
+    "event": "new"
+  },
+  {
+    "time_utc": "2026-12-22 21:21:30 UTC+0000",
+    "nid": 44469,
+    "doc_id": "gad.2026-Dec-22.01",
+    "event": "new"
+  }
+]

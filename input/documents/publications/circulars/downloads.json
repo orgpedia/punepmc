@@ -177702,5 +177702,309 @@
     "format": "pdf",
     "attempts": 1,
     "current": true
+  },
+  {
+    "fid": 42200,
+    "nids": [
+      44400
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/9978%20mandavkar.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-17.01.pdf"
+    ],
+    "size": 2537552,
+    "sha1": "968305c2c2c9c46659c96f6f40848c1d379f4089",
+    "last_modified": "Tue, 22 Dec 2026 05:19:00 GMT",
+    "etag": "\"6b2a0844-26b850\"",
+    "download_time_utc": "2026-12-22 21:21:43 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42201,
+    "nids": [
+      44402
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/9979%20dhangar.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-17.02.pdf"
+    ],
+    "size": 2697143,
+    "sha1": "51419117103984035ef73bb2b1314283ad665de0",
+    "last_modified": "Tue, 22 Dec 2026 05:31:13 GMT",
+    "etag": "\"6b2a0b21-2927b7\"",
+    "download_time_utc": "2026-12-22 21:21:52 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42202,
+    "nids": [
+      44404
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/9980%20bhadale.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-17.03.pdf"
+    ],
+    "size": 2654979,
+    "sha1": "be2dc8721324e6457291e9a60a7ff9b04c2b667a",
+    "last_modified": "Tue, 22 Dec 2026 05:35:29 GMT",
+    "etag": "\"6b2a0c21-288303\"",
+    "download_time_utc": "2026-12-22 21:22:01 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42203,
+    "nids": [
+      44406
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/9981%20satpute.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-17.04.pdf"
+    ],
+    "size": 2630188,
+    "sha1": "e26371520c15ab6d6a4433b6e37a5d88c7761f8e",
+    "last_modified": "Tue, 22 Dec 2026 05:38:41 GMT",
+    "etag": "\"6b2a0ce1-28222c\"",
+    "download_time_utc": "2026-12-22 21:22:10 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42204,
+    "nids": [
+      44408
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10016%20manasi%20sasane.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-18.01.pdf"
+    ],
+    "size": 2734354,
+    "sha1": "fa68395d8bca54b43685c3a41ba8d548898a4737",
+    "last_modified": "Tue, 22 Dec 2026 05:46:23 GMT",
+    "etag": "\"6b2a0eaf-29b912\"",
+    "download_time_utc": "2026-12-22 21:22:18 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42205,
+    "nids": [
+      44410
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10019%20akkale.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-18.02.pdf"
+    ],
+    "size": 2786937,
+    "sha1": "40b0cf8f1a61d89e49779cb85a484566623eb5b6",
+    "last_modified": "Tue, 22 Dec 2026 05:48:35 GMT",
+    "etag": "\"6b2a0f33-2a8679\"",
+    "download_time_utc": "2026-12-22 21:22:27 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42206,
+    "nids": [
+      44412
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10056%20kalamdane.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-18.03.pdf"
+    ],
+    "size": 2809616,
+    "sha1": "d1e9a8bad27c02ea7a3fe8cfda8f49acb30ccb79",
+    "last_modified": "Tue, 22 Dec 2026 05:50:28 GMT",
+    "etag": "\"6b2a0fa4-2adf10\"",
+    "download_time_utc": "2026-12-22 21:22:35 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42207,
+    "nids": [
+      44414
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10057%20paradhi.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-18.04.pdf"
+    ],
+    "size": 2787755,
+    "sha1": "5d0b790d17c3d38d20a7d34f8bd512f78c331330",
+    "last_modified": "Tue, 22 Dec 2026 05:52:49 GMT",
+    "etag": "\"6b2a1031-2a89ab\"",
+    "download_time_utc": "2026-12-22 21:22:44 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42208,
+    "nids": [
+      44416
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10058%20gaikwad.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-18.05.pdf"
+    ],
+    "size": 2766949,
+    "sha1": "bdf6687df39281628509286f293b04547b01227a",
+    "last_modified": "Tue, 22 Dec 2026 05:54:35 GMT",
+    "etag": "\"6b2a109b-2a3865\"",
+    "download_time_utc": "2026-12-22 21:22:52 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42209,
+    "nids": [
+      44418
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10060%20bhosale.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-18.06.pdf"
+    ],
+    "size": 2760763,
+    "sha1": "22b7777457eb13cd792a4e105416549f651d39c1",
+    "last_modified": "Tue, 22 Dec 2026 05:57:59 GMT",
+    "etag": "\"6b2a1167-2a203b\"",
+    "download_time_utc": "2026-12-22 21:23:01 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42210,
+    "nids": [
+      44420
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10061%20kasbe.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-18.07.pdf"
+    ],
+    "size": 2746445,
+    "sha1": "d3a841e8bc152f28c80169fe22e53de1636d57f5",
+    "last_modified": "Tue, 22 Dec 2026 06:00:33 GMT",
+    "etag": "\"6b2a1201-29e84d\"",
+    "download_time_utc": "2026-12-22 21:23:09 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42214,
+    "nids": [
+      44422
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10062%20ghate.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-18.08.pdf"
+    ],
+    "size": 2713854,
+    "sha1": "4df1d6fcedf933fb432e25710f4ffe4a66d8f295",
+    "last_modified": "Tue, 22 Dec 2026 06:03:23 GMT",
+    "etag": "\"6b2a12ab-2968fe\"",
+    "download_time_utc": "2026-12-22 21:23:17 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42219,
+    "nids": [
+      44424
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10063%20chaudhari.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-18.09.pdf"
+    ],
+    "size": 2756929,
+    "sha1": "5ef87a60914e7162fd41ee394d778ed21514ce34",
+    "last_modified": "Tue, 22 Dec 2026 06:05:32 GMT",
+    "etag": "\"6b2a132c-2a1141\"",
+    "download_time_utc": "2026-12-22 21:23:26 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42272,
+    "nids": [
+      44463
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/kanishtha%20shakha%20abhiyanta%20kamkaj.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/vigilance.2026-Dec-22.01.pdf"
+    ],
+    "size": 859830,
+    "sha1": "2ccd0aa614a39b4590fa5618d9bac1d1506af875",
+    "last_modified": "Tue, 22 Dec 2026 11:38:59 GMT",
+    "etag": "\"6b2a6153-d1eb6\"",
+    "download_time_utc": "2026-12-22 21:23:30 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42273,
+    "nids": [
+      44466
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/Self%20-Enumeration%20%2012-22-2026%2016.56.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/census.2026-Dec-22.01.pdf"
+    ],
+    "size": 622907,
+    "sha1": "b98152a904b816e2f33697cd1cb8f5cfe4ffe10f",
+    "last_modified": "Tue, 22 Dec 2026 11:44:55 GMT",
+    "etag": "\"6b2a62b7-9813b\"",
+    "download_time_utc": "2026-12-22 21:23:33 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42274,
+    "nids": [
+      44469
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10256_22122026.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-22.01.pdf"
+    ],
+    "size": 2409931,
+    "sha1": "76392946e8b83a122747709b203dc07507d56abe",
+    "last_modified": "Tue, 22 Dec 2026 13:19:24 GMT",
+    "etag": "\"6b2a78dc-24c5cb\"",
+    "download_time_utc": "2026-12-22 21:23:41 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
   }
 ]
