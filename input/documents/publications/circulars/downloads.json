@@ -178006,5 +178006,81 @@
     "format": "pdf",
     "attempts": 1,
     "current": true
+  },
+  {
+    "fid": 42291,
+    "nids": [
+      44482
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/Bhima%20koregaon%20nodal%20officer_2_02-Copy.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-23.01.pdf"
+    ],
+    "size": 310004,
+    "sha1": "1b47e76c8b2790671155e98210dcf04a2851ff33",
+    "last_modified": "Wed, 23 Dec 2026 10:53:49 GMT",
+    "etag": "\"6b2ba83d-4baf4\"",
+    "download_time_utc": "2026-12-23 21:11:56 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42306,
+    "nids": [
+      44487
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10294_23122026.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-23.02.pdf"
+    ],
+    "size": 644724,
+    "sha1": "6c54692fa72f623b98558dff552fa35820cf3409",
+    "last_modified": "Wed, 23 Dec 2026 12:55:43 GMT",
+    "etag": "\"6b2bc4cf-9d674\"",
+    "download_time_utc": "2026-12-23 21:11:59 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42308,
+    "nids": [
+      44491
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10292_23122026.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-23.03.pdf"
+    ],
+    "size": 237513,
+    "sha1": "e52ed16899549219dad536a56d6fb399394f6aae",
+    "last_modified": "Wed, 23 Dec 2026 12:59:21 GMT",
+    "etag": "\"6b2bc5a9-39fc9\"",
+    "download_time_utc": "2026-12-23 21:12:01 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42309,
+    "nids": [
+      44493
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10293_23122026.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-23.04.pdf"
+    ],
+    "size": 235351,
+    "sha1": "e7108fb30659125e2ff0c4e62da2ae4da9629d86",
+    "last_modified": "Wed, 23 Dec 2026 13:02:50 GMT",
+    "etag": "\"6b2bc67a-39757\"",
+    "download_time_utc": "2026-12-23 21:12:02 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
   }
 ]
