@@ -178082,5 +178082,43 @@
     "format": "pdf",
     "attempts": 1,
     "current": true
+  },
+  {
+    "fid": 42332,
+    "nids": [
+      44514
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10300_24122026.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-24.01.pdf"
+    ],
+    "size": 1804227,
+    "sha1": "d70df965c1078a11811d0dbcf39474d17e942d35",
+    "last_modified": "Thu, 24 Dec 2026 06:48:07 GMT",
+    "etag": "\"6b2cc027-1b87c3\"",
+    "download_time_utc": "2026-12-24 21:13:29 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
+  },
+  {
+    "fid": 42333,
+    "nids": [
+      44516
+    ],
+    "url": "https://webadmin.pmc.gov.in/sites/default/files/circular/10299_24122026.pdf",
+    "paths": [
+      "publications/circulars/pdfs/2026/gad.2026-Dec-24.02.pdf"
+    ],
+    "size": 206773,
+    "sha1": "8eaadd41b39ad7841bbc93bbdba0781a79928716",
+    "last_modified": "Thu, 24 Dec 2026 06:57:22 GMT",
+    "etag": "\"6b2cc252-327b5\"",
+    "download_time_utc": "2026-12-24 21:13:30 UTC+0000",
+    "status": "downloaded",
+    "format": "pdf",
+    "attempts": 1,
+    "current": true
   }
 ]
